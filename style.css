@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+    background: #D0F0C0;
+    color: rgb(16, 53, 27);
+    padding-inline: 2rem;
+}
+
+header{
+    padding-block: 2rem;
+    text-align: center;
+
+}
+
+#page {
+    max-width: 120rem;
+    margin-inline: auto;
+}
+
+fieldset{
+    padding: 1.5rem;
+    margin-bottom: 3rem;
+
+    label{
+        display: block;
+        margin-bottom: .5rem;
+    }
+
+    div{
+        margin-bottom: 1rem;
+    }
+
+    input{
+        padding: 1rem;
+        border-radius: 1rem;
+        border: none;
+        color: #00563B
+    }
+
+    input:focus,
+    input:hover{
+        outline: 2px solid #49796B;
+    }
+
+    input::placeholder{
+        color: #03C03C;
+    }
+
+    input[type=file]{
+        color: #FE0000;
+    }
+
+    input[type=checkbox],
+    input[type=radio] {
+        outline: none;
+    }
+
+    input + label {
+        display: inline;
+    }
+     h2{
+        margin-block: 2rem;
+     }
+
+     select {
+        padding: 1rem;
+        border-radius: 1rem;
+        resize: none;
+     }
+}
+
+button{
+    padding: 1rem 2rem;
+    margin-bottom: 2rem;
+    background-color: #00e087;
+    border: none;
+    color: #fff;
+    border-radius: 1rem;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+button:hover{
+    background: #96d08a;
+    transition: ease-in-out .4s;
+}
